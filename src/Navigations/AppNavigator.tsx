@@ -7,6 +7,7 @@ import {
 } from '@react-navigation/native-stack';
 
 import HomeScreen from '../Screens/HomeScreen';
+import LoginScreen from '../Screens/LoginScreen';
 import PlayerScreen from '../Screens/PlayerScreen';
 
 const Stack =
@@ -20,6 +21,11 @@ export default function AppNavigator() {
           headerShown: false,
         }}
       >
+        <Stack.Screen
+          name="Login"
+          component={LoginScreen}
+        />
+
         <Stack.Screen
           name="Home"
           component={HomeScreen}
